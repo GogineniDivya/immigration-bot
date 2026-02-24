@@ -1,0 +1,9 @@
+groq
+sentence-transformers
+chromadb
+requests
+beautifulsoup4
+lxml
+python-dotenv
+streamlit
+tiktoken
